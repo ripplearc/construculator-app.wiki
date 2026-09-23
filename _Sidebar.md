@@ -20,6 +20,7 @@
 ## Logs And Monitoring
 - [Sentry](Sentry)
 - [Posthog Integration](Posthog-Integration)
+- [PostHog and Sentry: Local Dev Setup](PostHog-and-Sentry-Local-Setup)
 
 ## Testing
 - [Directories](Directories)
